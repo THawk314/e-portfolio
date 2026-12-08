@@ -1,0 +1,330 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>e-portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+    <script src="app.js" defer></script>
+    <script
+      src="https://kit.fontawesome.com/a7a15f69c6.js"
+      crossorigin="anonymous"></script>
+      <script type="text/javascript"
+        src="https://cdn.jsdelivr.net/npm/@emailjs/browser@5/dist/email.min.js">
+</script>
+<script type="text/javascript">
+   (function(){
+      emailjs.init({
+        publicKey: "8oVd5ZsgJ4yo913PM",
+      });
+   })();
+</script>
+  </head>
+
+  <body>
+    <section id="landing-page">
+      <nav>
+        <figure>
+          <img id="personal-logo" src="./assets/TH-logo.png" alt="" />
+        </figure>
+        <ul class="nav__link--list">
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              >About</a
+            >
+          </li>
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              >Projects</a
+            >
+          </li>
+          <li class="nav__link">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              >Contact</a
+            >
+          </li>
+          <li class="nav__link click">
+            <a
+              href="#"
+              class="nav__link--anchor link__hover-effect link__hover-effect--black"
+              ><i class="fa-solid fa-circle-half-stroke"></i
+            ></a>
+          </li>
+        </ul>
+      </nav>
+
+      <header class="header">
+        <div class="header__content">
+          <h1 class="title">Hey,</h1>
+          <h1 class="title turquoise">I'm Thomas.</h1>
+          <p class="header__para">
+            I'm a <b class="turquoise">Frontend Software Engineer</b> with a
+            passion for great user experience.
+            <br />
+            Here's more <b class="turquoise">about me.</b>
+          </p>
+          <div class="social__list">
+            <a
+              href="https://google.com"
+              target="_blank"
+              class="social__link click"
+              ><i class="fa-brands fa-linkedin-in"></i
+            ></a>
+            <a href="#" class="social__link click"
+              ><i class="fa-brands fa-github"></i
+            ></a>
+            <a
+              href="./assets/David Bragg Resume.pdf"
+              target="_blank"
+              class="social__link click"
+              ><i class="fa-solid fa-file-pdf"></i
+            ></a>
+          </div>
+        </div>
+      </header>
+
+      <button class="mail__btn click" onclick="toggleModal()"><i class="fas fa-envelope"></i></button>
+      <a href="projects" class="scroll">
+        <div class="scroll__icon click"></div>
+      </a>
+
+      <!-- MODAL -->
+
+      <div class="modal">
+
+        <div class="modal__half modal__about">
+          <h3 class="modal__title modal__title--about">Here's a bit more about me.</h3>
+          <h4 class="modal__sub-title modal__sub-title--about">Frontend Software Engineer</h4>
+          <p class="modal__para">
+            I'm a <b  class="turquoise">Frontend Software Engineer</b> with a strong passion for developing websites with great <b class="turquoise">user experiences.</b>
+            <br>
+            I currently work on extremely difficult engineering problems and learn from a team consisting of some of the most <b class="turquoise">talented</b class="turquoise"> and <b class="turquoise">experienced</b> software engineers every day.
+          </p>
+          <div class="modal__languages">
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://tse3.mm.bing.net/th/id/OIP.eTgg667XGd11kvh3qtoWAwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""><b class="language__name">HTML</b>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://logowik.com/content/uploads/images/css-icon5555.logowik.com.webp"><b class="language__name">CSS</b>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://i.pinimg.com/736x/13/40/7c/13407c12f50f08d328800c3caef43f61.jpg" alt=""><b class="language__name">JAVA</b>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://www.clipartkey.com/mpngs/m/300-3002438_react-logo-png-transparent-cartoons-react-logo-svg.png" alt=""><b class="language__name">REACT</b>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://tse3.mm.bing.net/th/id/OIP.eTgg667XGd11kvh3qtoWAwHaHa?r=0&rs=1&pid=ImgDetMain&o=7&rm=3" alt=""><b class="language__name">HTML</b>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://logowik.com/content/uploads/images/css-icon5555.logowik.com.webp"><b class="language__name">CSS</b>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://i.pinimg.com/736x/13/40/7c/13407c12f50f08d328800c3caef43f61.jpg" alt=""><b class="language__name">JAVA</b>
+            </figure>
+            <figure class="modal__language">
+              <img class="modal__language--img" src="https://www.clipartkey.com/mpngs/m/300-3002438_react-logo-png-transparent-cartoons-react-logo-svg.png" alt=""><b class="language__name">REACT</b>
+            </figure>
+          </div>
+        </div>
+
+        <div class="modal__half modal__contact">
+         <i class="fas fa-times modal__exit click"></i>
+          <h3 class="modal__title modal__title--contact">
+          <span class="turquoise">Let's have a chat!</span>
+          </h3>
+          <h4 class="modal__sub-title modal__sub-title--contact">
+            I am currently open to new opportunities and would love to hear from you.
+          </h4>
+          <form id="contact__form" onsubmit="contact(event)">
+            <div class="form__item">
+              <label class="form__item--label"><span class="turquoise">Name</span></label>
+              <input class="input" name="user_name" type="text" required></input>
+            </div>
+            <div class="form__item">
+              <label class="form__item--label"><span class="turquoise">Email</span></label>
+              <input class="input" name="user_email" type="email" required></input>
+            </div>
+            <div class="form__item">
+              <label class="form__item--label"><span class="turquoise">Message</span></label>
+              <textarea class="input" name="message" type="text" required></textarea>
+            </div>
+            <button id="contact__submit" class="form__submit">Send it my way</button>
+          </form>
+
+          <!-- MODAL LOADING STATE -->
+
+          <div class="modal__overlay modal__overlay--loading">
+            <i class="fas fa-spinner"></i>
+          </div>
+
+          <!-- MODAL SUCCES -->
+
+          <div class="modal__overlay modal__overlay--success">
+            Thanks for the message! I am looking forward to speaking to you very soon.
+          </div>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- PROJECTS -->
+
+    <section id="projects">
+      <div class="container">
+        <div class="row">
+          <h1 class="section__title">
+            Here are some of my <span class="turquoise">projects</span>
+          </h1>
+          <ul class="projects__list">
+            <!-- PROJECT 1 -->
+
+            <li class="project">
+              <div class="project__wrapper">
+                <img
+                  src="./assets/google mockup.png"
+                  class="project__img"
+                  alt="media-devices" />
+                <div class="project__wrapper--bg"></div>
+                <div class="project__description">
+                  <h3 class="project__description--title">
+                    Car Sales Projects
+                  </h3>
+                  <h4 class="project__description--sub-title">
+                    Html, CSS, JavaScript, React, Vue, Vuex
+                  </h4>
+                  <p class="project__description--para">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Accusantium ipsam saepe aspernatur explicabo sequi at
+                    excepturi fugit, perspiciatis rerum veritatis nihil
+                    voluptate aliquid tenetur.
+                  </p>
+                  <div class="project__description--links">
+                    <a href="#" class="project__description--link"
+                      ><i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="#" class="project__description--link"
+                      ><i class="fas fa-link"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- PROJECT 2 -->
+
+            <li class="project">
+              <div class="project__wrapper">
+                <img
+                  src="./assets/google mockup.png"
+                  class="project__img"
+                  alt="media-devices" />
+                <div class="project__wrapper--bg"></div>
+                <div class="project__description">
+                  <h3 class="project__description--title">
+                    Car Sales Projects
+                  </h3>
+                  <h4 class="project__description--sub-title">
+                    Html, CSS, JavaScript, React, Vue, Vuex
+                  </h4>
+                  <p class="project__description--para">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Accusantium ipsam saepe aspernatur explicabo sequi at
+                    excepturi fugit, perspiciatis rerum veritatis nihil
+                    voluptate aliquid tenetur.
+                  </p>
+                  <div class="project__description--links">
+                    <a href="#" class="project__description--link"
+                      ><i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="#" class="project__description--link"
+                      ><i class="fas fa-link"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+
+            <!-- PROJECT 3 -->
+
+            <li class="project">
+              <div class="project__wrapper">
+                <img
+                  src="./assets/google mockup.png"
+                  class="project__img"
+                  alt="media-devices" />
+                <div class="project__wrapper--bg"></div>
+                <div class="project__description">
+                  <h3 class="project__description--title">
+                    Car Sales Projects
+                  </h3>
+                  <h4 class="project__description--sub-title">
+                    Html, CSS, JavaScript, React, Vue, Vuex
+                  </h4>
+                  <p class="project__description--para">
+                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
+                    Accusantium ipsam saepe aspernatur explicabo sequi at
+                    excepturi fugit, perspiciatis rerum veritatis nihil
+                    voluptate aliquid tenetur.
+                  </p>
+                  <div class="project__description--links">
+                    <a href="#" class="project__description--link"
+                      ><i class="fa-brands fa-github"></i>
+                    </a>
+                    <a href="#" class="project__description--link"
+                      ><i class="fas fa-link"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+      <div class="container">
+        <div class="row footer__row">
+          <figure>
+            <img
+              class="footer__logo--img"
+              src="./assets/TH logo black bg.png"
+              alt="footer image" />
+          </figure>
+          <div class="footer__social--list">
+            <a
+              href="#"
+              class="footer__social--link link__hover-effect link__hover-effect--white">
+              GitHub
+            </a>
+            <a
+              href="#"
+              class="footer__social--link link__hover-effect link__hover-effect--white">
+              LinkedIn
+            </a>
+            <a
+              href="#"
+              class="footer__social--link link__hover-effect link__hover-effect--white">
+              Contact
+            </a>
+            <a
+              href="#"
+              class="footer__social--link link__hover-effect link__hover-effect--white">
+              Resume
+            </a>
+          </div>
+          <div class="footer__copyright">Copyright &copy 2025 Thomas Hawk</div>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
